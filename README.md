@@ -23,9 +23,6 @@ directly so the underlying algorithms are transparent and testable.
 
 - **Voice Enabled Chat UI:** https://cheryl-joseph.github.io/voice-controlled-rag-model/
 
-> **Note:** Free-tier Render instances spin down after inactivity — the
-> first request may take 30-50 seconds to wake up.
-
 ## Architecture
 
 ```
@@ -61,7 +58,7 @@ Query:     Voice/Text → STT (optional) → Hybrid Search (BM25 + dense, fused 
 
 ## Tech stack
 
-Python · FastAPI · Streamlit · sentence-transformers · OpenAI · Sarvam STT · Docker · Render
+Python · sentence-transformers · OpenAI · Sarvam STT · Docker · Render
 
 ## Local setup
 
