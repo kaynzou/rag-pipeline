@@ -6,7 +6,7 @@ component (chunking, embeddings, vector search, keyword search, hybrid retrieval
 reranking, grounded generation, guardrails, latency analytics) is implemented
 directly so the underlying algorithms are transparent and testable.
 
-## What's new (HH Goa 2026 build)
+## What's new
 
 - **Voice input**: record or upload audio; transcribed via Sarvam STT before retrieval.
 - **Multi-strategy chunking**: fixed-size, semantic (sentence-based), paragraph-aware,
