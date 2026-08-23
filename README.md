@@ -22,7 +22,6 @@ directly so the underlying algorithms are transparent and testable.
 ## Live Demo
 
 - **Voice Enabled Chat UI:** https://cheryl-joseph.github.io/voice-controlled-rag-model/
-- **API (FastAPI):** https://rag-pipeline-o0f1.onrender.com/
 
 > **Note:** Free-tier Render instances spin down after inactivity — the
 > first request may take 30-50 seconds to wake up.
