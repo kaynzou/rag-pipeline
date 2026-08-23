@@ -21,7 +21,7 @@ directly so the underlying algorithms are transparent and testable.
 
 ## Live Demo
 
-- **Chat UI (Streamlit):** https://upgraded-trout-r4xwgr6w96qv3wpp6-8501.app.github.dev/
+- **Voice Enabled Chat UI:** https://cheryl-joseph.github.io/voice-controlled-rag-model/
 - **API (FastAPI):** https://rag-pipeline-o0f1.onrender.com/
 
 > **Note:** Free-tier Render instances spin down after inactivity — the
